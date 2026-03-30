@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oxford Lookup</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <span class="logo">Oxford Lookup</span>
+  </div>
+
+  <div class="search-row">
+    <input id="search" type="text" placeholder="Enter a word…" autocomplete="off" spellcheck="false">
+    <button id="search-btn">Look up</button>
+  </div>
+
+  <div id="result" class="result-area"></div>
+
+  <div class="history-section">
+    <div class="history-header">
+      <span class="history-title">Recent lookups</span>
+      <button id="view-all">View all history →</button>
+    </div>
+    <table id="mini-history">
+      <thead>
+        <tr>
+          <th>Word</th>
+          <th>Type</th>
+          <th>IPA</th>
+          <th>Meaning</th>
+        </tr>
+      </thead>
+      <tbody id="mini-history-body"></tbody>
+    </table>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

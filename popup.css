@@ -1,0 +1,191 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 480px;
+  min-height: 200px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 14px;
+  color: #1a1a1a;
+  background: #fff;
+}
+
+/* ── Header ── */
+.header {
+  background: #1a3c5e;
+  padding: 10px 14px;
+}
+
+.logo {
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 0.3px;
+}
+
+/* ── Search row ── */
+.search-row {
+  display: flex;
+  gap: 6px;
+  padding: 12px 14px 8px;
+}
+
+#search {
+  flex: 1;
+  padding: 7px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+#search:focus {
+  border-color: #1a3c5e;
+}
+
+#search-btn {
+  padding: 7px 14px;
+  background: #1a3c5e;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s;
+}
+
+#search-btn:hover  { background: #24537f; }
+#search-btn:active { background: #122d47; }
+#search-btn:disabled { background: #999; cursor: default; }
+
+/* ── Result area ── */
+.result-area {
+  min-height: 48px;
+  padding: 10px 14px;
+  border-bottom: 1px solid #eee;
+}
+
+.result-area.error   { color: #c0392b; font-style: italic; }
+.result-area.loading { color: #888; font-style: italic; }
+
+.result-card .result-word {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-bottom: 2px;
+}
+
+.result-card .result-word strong {
+  font-size: 17px;
+  color: #1a1a1a;
+}
+
+.result-card .type {
+  font-size: 12px;
+  color: #888;
+  font-style: italic;
+}
+
+.result-card .ipa {
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.result-card .meaning {
+  line-height: 1.5;
+  margin-bottom: 4px;
+  overflow: hidden;
+  word-break: break-word;
+}
+
+.result-card .example {
+  font-style: italic;
+  color: #555;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.result-card .oxford-link {
+  font-size: 12px;
+  color: #1a6fb5;
+  text-decoration: none;
+}
+.result-card .oxford-link:hover { text-decoration: underline; }
+
+.result-card .notice {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #c0392b;
+}
+.result-card .notice a { color: #c0392b; }
+
+/* ── History section ── */
+.history-section {
+  padding: 8px 14px 12px;
+}
+
+.history-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.history-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+#view-all {
+  font-size: 12px;
+  color: #1a6fb5;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  text-decoration: none;
+}
+#view-all:hover { text-decoration: underline; }
+
+/* ── Mini history table ── */
+#mini-history {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+#mini-history th {
+  text-align: left;
+  padding: 3px 4px;
+  color: #888;
+  font-weight: 600;
+  border-bottom: 1px solid #eee;
+}
+
+#mini-history td {
+  padding: 4px 4px;
+  border-bottom: 1px solid #f5f5f5;
+  vertical-align: top;
+  max-width: 80px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#mini-history .cell-word    { font-weight: 600; max-width: 70px; }
+#mini-history .cell-type    { color: #888; max-width: 55px; }
+#mini-history .cell-ipa     { font-family: 'Courier New', monospace; font-size: 11px; color: #555; max-width: 80px; }
+#mini-history .cell-meaning { max-width: 180px; white-space: normal; word-break: break-word; }
+
+.empty-row { color: #aaa; font-style: italic; text-align: center; padding: 8px 0; }
+.muted { color: #bbb; }

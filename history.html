@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oxford Lookup — History</title>
+  <link rel="stylesheet" href="history.css">
+</head>
+<body>
+  <header class="page-header">
+    <h1>Oxford Lookup — History</h1>
+    <button id="clear-all">Clear all history</button>
+  </header>
+
+  <main>
+    <table id="history-table">
+      <thead>
+        <tr>
+          <th class="col-word">Word</th>
+          <th class="col-type">Type</th>
+          <th class="col-ipa">IPA</th>
+          <th class="col-meaning">Meaning</th>
+          <th class="col-example">Example <span class="hint">(click to edit)</span></th>
+          <th class="col-source">Source</th>
+          <th class="col-actions">Actions</th>
+        </tr>
+      </thead>
+      <tbody id="history-body"></tbody>
+    </table>
+  </main>
+
+  <script src="history.js"></script>
+</body>
+</html>

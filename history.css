@@ -1,0 +1,167 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 14px;
+  color: #1a1a1a;
+  background: #f5f7fa;
+  min-height: 100vh;
+}
+
+/* ── Header ── */
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #1a3c5e;
+  color: #fff;
+  padding: 14px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.page-header h1 {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+#clear-all {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 4px;
+  padding: 6px 14px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+#clear-all:hover { background: rgba(255, 255, 255, 0.25); }
+
+/* ── Main ── */
+main {
+  padding: 20px 24px;
+  overflow-x: auto;
+}
+
+/* ── Table ── */
+#history-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+#history-table thead {
+  background: #f0f4f8;
+}
+
+#history-table th {
+  text-align: left;
+  padding: 10px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  border-bottom: 2px solid #e0e6ed;
+  white-space: nowrap;
+}
+
+.hint {
+  font-weight: 400;
+  text-transform: none;
+  color: #aaa;
+  letter-spacing: 0;
+}
+
+#history-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #f0f0f0;
+  vertical-align: top;
+  line-height: 1.45;
+}
+
+#history-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+#history-table tbody tr:nth-child(even) {
+  background: #fafbfc;
+}
+
+#history-table tbody tr:hover {
+  background: #f0f6ff;
+}
+
+/* ── Column widths ── */
+.col-word    { width: 110px; font-weight: 600; }
+.col-type    { width: 80px;  color: #888; font-style: italic; }
+.col-ipa     { width: 110px; font-family: 'Courier New', monospace; font-size: 13px; color: #555; }
+.col-meaning { min-width: 160px; }
+.col-example { min-width: 160px; cursor: pointer; }
+.col-source  { width: 90px; }
+.col-actions { width: 80px; }
+
+/* ── Example cell ── */
+.example-cell:hover {
+  background: #fffbe6;
+}
+
+.add-example {
+  color: #bbb;
+  font-style: italic;
+}
+
+.example-cell textarea {
+  width: 100%;
+  min-height: 52px;
+  padding: 4px 6px;
+  font-family: inherit;
+  font-size: 13px;
+  border: 1px solid #1a6fb5;
+  border-radius: 3px;
+  resize: vertical;
+  outline: none;
+  background: #fff;
+}
+
+/* ── Source link ── */
+.col-source a {
+  color: #1a6fb5;
+  text-decoration: none;
+  font-size: 13px;
+}
+.col-source a:hover { text-decoration: underline; }
+
+/* ── Delete button ── */
+.del-btn {
+  background: none;
+  border: 1px solid #e0454a;
+  color: #e0454a;
+  border-radius: 3px;
+  padding: 4px 9px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.12s, color 0.12s;
+}
+.del-btn:hover {
+  background: #e0454a;
+  color: #fff;
+}
+
+/* ── Empty state ── */
+.empty-state {
+  text-align: center;
+  color: #aaa;
+  font-style: italic;
+  padding: 32px !important;
+}
